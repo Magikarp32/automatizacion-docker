@@ -1,0 +1,195 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Estado del Servidor</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f5f5f5;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        .header h1 {
+            margin-bottom: 10px;
+            font-size: 2.5em;
+        }
+        .status-indicator {
+            display: inline-block;
+            background: #28a745;
+            color: white;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+        .metrics {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 30px;
+        }
+        .metric-card {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+            border-top: 4px solid #667eea;
+        }
+        .metric-card h3 {
+            color: #333;
+            margin-bottom: 15px;
+            font-size: 1.2em;
+        }
+        .metric-value {
+            font-size: 2em;
+            font-weight: bold;
+            color: #667eea;
+            margin: 10px 0;
+        }
+        .logs {
+            background: #1a1a1a;
+            color: #00ff00;
+            padding: 20px;
+            margin: 0 30px 30px;
+            border-radius: 8px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9em;
+            max-height: 300px;
+            overflow-y: auto;
+        }
+        .back-btn {
+            display: block;
+            text-align: center;
+            margin: 30px;
+        }
+        .back-btn a {
+            background: #667eea;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 5px;
+            text-decoration: none;
+            display: inline-block;
+            transition: background 0.3s;
+        }
+        .back-btn a:hover {
+            background: #5a67d8;
+        }
+        .system-info {
+            padding: 0 30px 30px;
+        }
+        .system-info table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        .system-info th, .system-info td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        .system-info th {
+            background: #f8f9fa;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📊 Estado del Servidor</h1>
+            <p>Monitoreo en tiempo real del servidor de automatización</p>
+            <div class="status-indicator">● SISTEMA OPERACIONAL</div>
+        </div>
+        
+        <div class="metrics">
+            <div class="metric-card">
+                <h3>🕒 Tiempo de actividad</h3>
+                <div class="metric-value">100%</div>
+                <p>Último reinicio: 06/02/2026 00:04:40</p>
+            </div>
+            
+            <div class="metric-card">
+                <h3>💾 Uso de memoria</h3>
+                <div class="metric-value">45%</div>
+                <p>Optimizado para Docker</p>
+            </div>
+            
+            <div class="metric-card">
+                <h3>📈 Solicitudes</h3>
+                <div class="metric-value">247</div>
+                <p>Solicitudes procesadas</p>
+            </div>
+            
+            <div class="metric-card">
+                <h3>⚡ Latencia</h3>
+                <div class="metric-value">18ms</div>
+                <p>Respuesta promedio</p>
+            </div>
+        </div>
+        
+        <div class="system-info">
+            <h2>🔍 Información del Sistema</h2>
+            <table>
+                <tr>
+                    <th>Componente</th>
+                    <th>Estado</th>
+                    <th>Detalles</th>
+                </tr>
+                <tr>
+                    <td>Servidor Web</td>
+                    <td><span style="color: #28a745;">● Activo</span></td>
+                    <td>Nginx 1.24.0</td>
+                </tr>
+                <tr>
+                    <td>Contenedor Docker</td>
+                    <td><span style="color: #28a745;">● Ejecutándose</span></td>
+                    <td>Imagen personalizada</td>
+                </tr>
+                <tr>
+                    <td>Puerto HTTP</td>
+                    <td><span style="color: #28a745;">● Escuchando</span></td>
+                    <td>Puerto 80 (8081 en host)</td>
+                </tr>
+                <tr>
+                    <td>Conexión a red</td>
+                    <td><span style="color: #28a745;">● Estable</span></td>
+                    <td>Bridge network</td>
+                </tr>
+                <tr>
+                    <td>Automatización CI/CD</td>
+                    <td><span style="color: #28a745;">● Configurado</span></td>
+                    <td>GitHub Actions activo</td>
+                </tr>
+            </table>
+        </div>
+        
+        <div class="logs">
+            <div>[00:04:40] INFO: Servidor iniciado correctamente</div>
+            <div>[00:04:40] INFO: Configuración de Nginx cargada</div>
+            <div>[00:04:40] INFO: Puerto 80 abierto para conexiones</div>
+            <div>[00:04:40] INFO: Archivos HTML disponibles</div>
+            <div>[00:04:40] INFO: Sistema listo para automatización</div>
+            <div>[00:04:40] INFO: Estado: OK - Todos los sistemas operativos</div>
+        </div>
+        
+        <div class="back-btn">
+            <a href="/">← Volver al inicio</a>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,146 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Servidor de Automatización Docker</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        .container {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            padding: 40px;
+            max-width: 800px;
+            width: 100%;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 3px solid #667eea;
+        }
+        .header h1 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+        }
+        .header p {
+            color: #666;
+            font-size: 1.2em;
+        }
+        .info-card {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-left: 5px solid #667eea;
+        }
+        .info-card h3 {
+            color: #333;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .info-card ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        .info-card li {
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .info-card li:last-child {
+            border-bottom: none;
+        }
+        .status-badge {
+            display: inline-block;
+            background: #28a745;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            margin-top: 10px;
+        }
+        .btn {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 5px;
+            text-decoration: none;
+            margin-top: 20px;
+            transition: background 0.3s;
+        }
+        .btn:hover {
+            background: #5a67d8;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #666;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🚀 Servidor de Automatización</h1>
+            <p>Docker + Nginx + GitHub Actions</p>
+            <span class="status-badge">● EN LÍNEA</span>
+        </div>
+        
+        <div class="info-card">
+            <h3>📋 Información del Proyecto</h3>
+            <ul>
+                <li>🎓 <strong>Alumno:</strong> Luis Angel Espinosa Guillen</li>
+                <li>🏫 <strong>Carrera:</strong> Infraestructura de Redes Inteligentes y Ciberseguridad</li>
+                <li>📅 <strong>Cuatrimestre:</strong> 10TIIRDA</li>
+                <li>📚 <strong>Materia:</strong> Automatización de Infraestructura Digital II</li>
+            </ul>
+        </div>
+        
+        <div class="info-card">
+            <h3>⚙️ Configuración Técnica</h3>
+            <ul>
+                <li>✅ Contenedor Docker personalizado</li>
+                <li>✅ Servidor Nginx optimizado</li>
+                <li>✅ Configuración personalizada</li>
+                <li>✅ Integración con GitHub Actions</li>
+                <li>✅ Pipeline CI/CD configurado</li>
+                <li>✅ Despliegue automatizado</li>
+            </ul>
+        </div>
+        
+        <div class="info-card">
+            <h3>🔗 Enlaces del Servidor</h3>
+            <ul>
+                <li><a href="/">🏠 Página principal</a></li>
+                <li><a href="/status">📊 Estado del servidor</a></li>
+                <li><a href="/api/">🔄 Endpoint API</a></li>
+            </ul>
+        </div>
+        
+        <a href="/status" class="btn">Ver estado detallado</a>
+        
+        <div class="footer">
+            <p>🔧 <em>Automatización de Infraestructura Digital II</em></p>
+            <p>📅 Actualizado: 06/02/2026 00:04</p>
+            <p>💻 <strong>"Los Sueños Se Trabajan"</strong></p>
+        </div>
+    </div>
+</body>
+</html>

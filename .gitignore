@@ -1,0 +1,27 @@
+﻿# Docker
+Dockerfile.bak
+.dockerignore
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Archivos temporales
+temp/
+tmp/
+
+# Secrets - NUNCA subir secrets a Git
+.env
+*.pem
+*.key
